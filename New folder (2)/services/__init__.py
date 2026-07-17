@@ -1,0 +1,1 @@
+from .student_service import get_std_all, add_student
